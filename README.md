@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/离线番剧索引-8919_部-2456a6" alt="离线番剧索引 8919 部">
   <img src="https://img.shields.io/badge/逐集统计-17589_集-6fb4e8" alt="逐集统计 17589 集">
   <img src="https://img.shields.io/badge/Python-只用标准库-2ba6a0" alt="Python 只用标准库">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/许可证-CC0_随便用-8a63d2" alt="许可证 CC0，随便用"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/许可证-MIT-8a63d2" alt="许可证 MIT"></a>
 </p>
 
 <p align="center">
@@ -162,12 +162,12 @@ anime-story/          技能本体，安装时只需要这个文件夹
 ├── assets/           作品文件夹的模板
 └── scripts/          查撞梗、建文件夹、查漏洞的小工具和离线索引
 docs/                 本页用的图片
-LICENSE               许可证（CC0 1.0）
+LICENSE               许可证（MIT）
 ```
 
 ## 资料来源和授权
 
-**随便用。** 本项目按 [CC0 1.0](LICENSE) 放进公有领域：可以改、可以商用、可以再发布，不用署名，也不用问我。用它写出来的故事，这个项目不主张任何权利。
+本项目用 [MIT 许可证](LICENSE)：可以改、可以商用、可以再发布，只要保留原来的版权和许可声明。用它写出来的故事，这个项目不主张任何权利。
 
 唯一的例外是番剧索引 `anime-story/scripts/anime_index.tsv.gz`，它整理自 Bangumi，要沿用原来的 CC BY-SA 3.0：再发布时注明来源，并用同样的授权。不想管这条，删掉这个文件就行，只有 `trend.py` 会用不了。
 
