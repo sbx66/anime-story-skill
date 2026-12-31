@@ -12,6 +12,7 @@
   <img src="https://img.shields.io/badge/离线番剧索引-8919_部-2456a6" alt="离线番剧索引 8919 部">
   <img src="https://img.shields.io/badge/逐集统计-17589_集-6fb4e8" alt="逐集统计 17589 集">
   <img src="https://img.shields.io/badge/Python-只用标准库-2ba6a0" alt="Python 只用标准库">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/许可证-CC0_随便用-8a63d2" alt="许可证 CC0，随便用"></a>
 </p>
 
 <p align="center">
@@ -161,11 +162,16 @@ anime-story/          技能本体，安装时只需要这个文件夹
 ├── assets/           作品文件夹的模板
 └── scripts/          查撞梗、建文件夹、查漏洞的小工具和离线索引
 docs/                 本页用的图片
+LICENSE               许可证（CC0 1.0）
 ```
 
 ## 资料来源和授权
 
-- **番剧数据**：来自 [Bangumi 番组计划](https://bgm.tv) 2026 年 12 月 29 日的[公开导出](https://github.com/bangumi/Archive)。离线索引 `anime_index.tsv.gz` 由它整理而来，只有名称、年月、集数、评分和标签，按 [CC BY-SA](https://creativecommons.org/licenses/by-sa/3.0/deed.zh-hans) 提供。
+**随便用。** 本项目按 [CC0 1.0](LICENSE) 放进公有领域：可以改、可以商用、可以再发布，不用署名，也不用问我。用它写出来的故事，这个项目不主张任何权利。
+
+唯一的例外是番剧索引 `anime-story/scripts/anime_index.tsv.gz`，它整理自 Bangumi，要沿用原来的 CC BY-SA 3.0：再发布时注明来源，并用同样的授权。不想管这条，删掉这个文件就行，只有 `trend.py` 会用不了。
+
+- **番剧数据**：来自 [Bangumi 番组计划](https://bgm.tv) 2026 年 12 月 29 日的[公开导出](https://github.com/bangumi/Archive)。离线索引 `anime_index.tsv.gz` 由它整理而来，只有名称、年月、集数、评分和标签，按 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.zh-hans) 提供。
 - **外形和性格统计**：来自 [VNDB](https://vndb.org/d14) 的公开数据（ODbL），是视觉小说角色，和番剧相通但不完全一样。
 - **标签补充**：[AniList](https://anilist.co) 人气前 2000 的电视番，只保留了汇总结果。
 - **创作方法**：参考了多位编剧、导演的访谈和评论，哪些读过原文、哪些只看过摘要，都写在 [`sources.md`](anime-story/references/sources.md)。
